@@ -1,0 +1,7 @@
+{
+  "name": "Visit Ngũ Hành Sơn",
+  "description": "A comprehensive travel guide and price checker for Ngũ Hành Sơn, Đà Nẵng, featuring AI-powered itineraries and local insights.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
